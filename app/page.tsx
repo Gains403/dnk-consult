@@ -1,6 +1,4 @@
 import React from "react";
-
-import Navbar from "./components/navbar";
 import Hero from "./components/hero";
 import ProductCarousel from "./components/ProductCarousel";
 import "slick-carousel/slick/slick.css";
@@ -14,7 +12,7 @@ import Contact from "./components/contact";
 export default function Home(){
     return(
         <>
-        <Navbar/>
+        
         <Hero/>
         <About/>
         <ProductCarousel/>

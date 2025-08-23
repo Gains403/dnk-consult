@@ -1,5 +1,7 @@
 'use client'
-import Slider from 'react-slick'
+import Slider from 'react-slick';
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 const products = [
     { id: 1, name: "Cement", img: "/images/dnk-product1.jpeg" },
